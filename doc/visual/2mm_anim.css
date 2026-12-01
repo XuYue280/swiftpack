@@ -1,0 +1,45 @@
+/* 2MM baseline animation (doc/visual/2mm_anim.js) */
+.mm-anim {
+  --mm-idle: #ecebe6;
+  --mm-grid: #b4b2a9;
+  --mm-read: #5dcaa5;
+  --mm-write: #ef9f27;
+  --mm-partial: #fac775;
+  --mm-complete: #97c459;
+  --mm-outer: #d85a30;
+  --mm-text: #2c2c2a;
+  --mm-muted: #5f5e5a;
+  margin: 1em 0 1.5em;
+  max-width: 680px;
+}
+[data-md-color-scheme="slate"] .mm-anim {
+  --mm-idle: #2f2f35;
+  --mm-grid: #5f5e5a;
+  --mm-text: #e6e6e6;
+  --mm-muted: #b4b2a9;
+}
+.mm-ctrl { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.mm-ctrl button {
+  width: 32px; height: 28px; padding: 0; cursor: pointer;
+  border: 1px solid var(--mm-grid); border-radius: 6px;
+  background: transparent; color: var(--mm-text); font-size: 14px; line-height: 1;
+}
+.mm-slider { flex: 1; min-width: 0; }
+.mm-count { font-size: 12px; color: var(--mm-muted); min-width: 56px; text-align: right; }
+.mm-svg { display: block; }
+.mm-label { font-size: 14px; font-weight: 500; fill: var(--mm-text); }
+.mm-op { font-size: 16px; fill: var(--mm-muted); }
+.mm-cell { stroke: var(--mm-grid); stroke-width: 0.5; }
+.mm-idle { fill: var(--mm-idle); background: var(--mm-idle); }
+.mm-read { fill: var(--mm-read); background: var(--mm-read); }
+.mm-write { fill: var(--mm-write); background: var(--mm-write); }
+.mm-partial { fill: var(--mm-partial); background: var(--mm-partial); }
+.mm-complete { fill: var(--mm-complete); background: var(--mm-complete); }
+.mm-val { font-size: 12px; font-family: monospace; fill: var(--mm-text); }
+.mm-val-on { fill: #2c2c2a; }
+.mm-rname { font-size: 12px; font-family: monospace; fill: var(--mm-muted); }
+.mm-outer { fill: none; stroke: var(--mm-outer); stroke-width: 2; stroke-dasharray: 4 3; }
+.mm-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--mm-muted); margin-top: 4px; }
+.mm-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.mm-sw { display: inline-block; width: 12px; height: 12px; border-radius: 2px; }
+.mm-sw.mm-box { border: 2px dashed var(--mm-outer); box-sizing: border-box; border-radius: 0; }

@@ -18,6 +18,10 @@ doc/*
 !doc/2mm_ast.png
 !doc/2mm_dfg.png
 
+# Keep the 2MM README / site assets: GIFs, JS/CSS/HTML animation
+!doc/visual/
+!doc/benchmarks/
+
 # Distribution / packaging
 .Python
 build/
