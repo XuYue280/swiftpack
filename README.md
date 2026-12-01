@@ -390,7 +390,7 @@ All numbers were measured on the ECE server with the setup above, one full `sbat
 | 15_Transposed_Np_Dot           | 67.7    | 67.6     |
 | 16_Transposed_Np_Dot_Block     | 70.3    | 71.0     |
 
-The two plots show the same runs as bar charts of GFLOP/s on a log scale.
+The two plots show the same runs as bar charts of GFLOP/s on a log scale. (Please run sbatch run_bench.sh on the ECE server to get the plots below)
 
 **N = 512**
 
