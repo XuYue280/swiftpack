@@ -14,6 +14,10 @@ __pycache__/
 # Ignore everything inside the doc directory by default
 doc/*
 
+# Keep the 2MM AST / DFG figures
+!doc/2mm_ast.png
+!doc/2mm_dfg.png
+
 # Distribution / packaging
 .Python
 build/
@@ -224,3 +228,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Output files
+*.out

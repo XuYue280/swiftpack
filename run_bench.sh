@@ -16,4 +16,15 @@ pip install -r $(pwd)/requirements.txt
 
 export NUMBA_NUM_THREADS=20
 
-python3 $(pwd)/benchmarks/matmul_numba_bench.py 512 $(pwd)/doc/matmul_numba_bench_512.png
+# 2MM benchmark plots (README results)
+python3 $(pwd)/benchmarks/2mm_numba_bench.py 512 $(pwd)/doc/2mm_numba_bench_512.png
+# comment out, if you want to run N=1024
+# python3 $(pwd)/benchmarks/2mm_numba_bench.py 1024 $(pwd)/doc/2mm_numba_bench_1024.png
+
+# baseline animations (GIF backups for README, needs Pillow)
+python3 $(pwd)/doc/visual/make_gifs.py $(pwd)/doc/visual/gifs
+
+# 2MM roofline (output: demos/roofline_output/)
+python3 $(pwd)/demos/run_roofline.py $(pwd)/benchmarks/2mm_numba_bench.py --n 2mm=512
+# comment out, if you want to run N=1024
+# python3 $(pwd)/demos/run_roofline.py $(pwd)/benchmarks/2mm_numba_bench.py --n 2mm=1024

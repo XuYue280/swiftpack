@@ -27,6 +27,13 @@ nav:
   - Benchmark:
       - Matrix multiplication: benchmarks/matmul.md
       - Cholesky decomposition: benchmarks/cholesky.md
+      - 2MM optimization: benchmarks/2mm.md
 
+
+extra_css:
+  - visual/2mm_anim.css
+
+extra_javascript:
+  - visual/2mm_anim.js
 
 copyright: Copyright &copy; 2026 <a href="https://github.com/swiftware-lab" target="_blank" rel="noopener">SwiftWare Lab</a>. All rights reserved.
